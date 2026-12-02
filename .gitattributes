@@ -1,0 +1,18 @@
+# the art, the videos and the screenshots are big binary files: Git LFS keeps the repo quick to clone
+Art/**/*.png filter=lfs diff=lfs merge=lfs -text
+Art/**/*.PNG filter=lfs diff=lfs merge=lfs -text
+Art/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+Art/**/*.jpeg filter=lfs diff=lfs merge=lfs -text
+Art/**/*.webp filter=lfs diff=lfs merge=lfs -text
+Art/**/*.glb filter=lfs diff=lfs merge=lfs -text
+Art/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+Art/**/*.blend filter=lfs diff=lfs merge=lfs -text
+Art/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+Art/**/*.zip filter=lfs diff=lfs merge=lfs -text
+Videos/** filter=lfs diff=lfs merge=lfs -text
+Screenshots/** filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.mov filter=lfs diff=lfs merge=lfs -text
+*.command text eol=lf
+*.bat text eol=crlf
+*.ps1 text eol=crlf

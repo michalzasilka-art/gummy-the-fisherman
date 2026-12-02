@@ -12,6 +12,24 @@ A fishing party game for learning English. Players take turns filling the gap in
 
 This repository is a snapshot of the live Production files on fugio.co. The live site is still deployed from the fugio-site folder with the Vercel CLI, not from this repository.
 
+## Get the whole game
+
+This repository holds **everything** for Gummy the Fisherman: the game itself (the big-screen version and the phone version) with all its pictures, sounds and videos, plus the art sources (backgrounds, every fish, lobby icons, menu/map/UI, the phone remake art, content lists, references), screenshots, gameplay and cutscene videos and the game-mechanics document. The big binary files (`Art/`, `Videos/`, `Screenshots/`) are stored with **Git LFS**, so install it once before cloning:
+
+```bash
+git lfs install
+git clone https://github.com/michalzasilka-art/gummy-the-fisherman.git
+```
+
+(Without Git LFS the clone still runs the game; only the files in `Art/`, `Videos/` and `Screenshots/` arrive as small pointer files. `git lfs pull` fetches them later.) The **Download ZIP** button on GitHub includes the LFS files too.
+
+## Play it
+
+- **Mac:** double-click `Start game (Mac).command` (if macOS blocks it: right-click → Open → Open).
+- **Windows:** double-click `Start game (Windows).bat` (uses Python if installed, otherwise PowerShell, which is built in).
+
+The browser opens the big-screen game at http://localhost:8091/gummy-fisherman-copy/ (the phone version is at /gummy-fisherman-mobile/). Keep the black window open while you play. The fonts and three small libraries (PeerJS, qrcode-generator, jsPDF) come from CDNs, and the online Fish Index (`/api/gummy`) only works on the live site; the game carries on without it.
+
 ## What is here
 
 | Path | What it is |
@@ -25,6 +43,12 @@ This repository is a snapshot of the live Production files on fugio.co. The live
 | `notes/gummy-the-fisherman/` | The game's notes pages (fugio.co/notes/gummy-the-fisherman/) |
 | `api/gummy.js` | The Fish Index API (`/api/gummy`, Vercel Blob). It runs on bitta.net; on fugio.co the call returns 404 and the game keeps the index in the browser |
 | `tools/build-packages.js` | Turns the gap-fill content JSON into `packages.js` |
+| `Art/` | Art sources: `Backgrounds/`, `Fishes/`, `Lobby Icons/`, `Menu, Map and UI/`, `Phone Remake Art/`, `content/` (content lists), `references/` |
+| `Videos/` | An 80-second gameplay recording (1 Dec 2026) and `Cutscenes/` (every cutscene video and its source pictures) |
+| `Screenshots/` | Gameplay screenshots (1 Dec 2026) and teaser pictures |
+| `Mechanics/GAME-MECHANICS.md` | How the whole game works: steps, rules, scoring, English content, places, fish, controls, code, history |
+| `defeatthemonster/art/` | One picture the game loads from the fugio.co site |
+| `Start game (Mac).command`, `Start game (Windows).bat`, `serve.ps1`, `index.html` | Start the game on your computer (see Play it) |
 
 ## Run it locally
 

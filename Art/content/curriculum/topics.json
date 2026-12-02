@@ -1,0 +1,1757 @@
+[
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 1,
+  "title": "Personal pronouns – I, you, he, she, it",
+  "example": "I am Tom.",
+  "file": "A0-G01.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 2,
+  "title": "Verb to be – am, is, are",
+  "example": "She is happy.",
+  "file": "A0-G02.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 3,
+  "title": "Basic affirmative sentences",
+  "example": "I am six.",
+  "file": "A0-G03.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 4,
+  "title": "Basic negative sentences",
+  "example": "I am not sad.",
+  "file": "A0-G04.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 5,
+  "title": "Simple questions with to be",
+  "example": "Are you happy?",
+  "file": "A0-G05.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 6,
+  "title": "Articles – a/an",
+  "example": "a cat, an apple",
+  "file": "A0-G06.json",
+  "reuse": true
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 7,
+  "title": "Singular and regular plural nouns",
+  "example": "one dog, two dogs",
+  "file": "A0-G07.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 8,
+  "title": "Demonstratives – this/that",
+  "example": "This is my bag.",
+  "file": "A0-G08.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 9,
+  "title": "Possessive adjectives – my, your",
+  "example": "My name is Anna.",
+  "file": "A0-G09.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 10,
+  "title": "Have got – basic affirmative",
+  "example": "I have got a dog.",
+  "file": "A0-G10.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 11,
+  "title": "Can/can't – basic ability",
+  "example": "I can jump.",
+  "file": "A0-G11.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 12,
+  "title": "Imperatives",
+  "example": "Stand up!",
+  "file": "A0-G12.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 13,
+  "title": "Basic adjectives",
+  "example": "a big dog",
+  "file": "A0-G13.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 14,
+  "title": "Basic prepositions – in, on, under",
+  "example": "The ball is under the table.",
+  "file": "A0-G14.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 15,
+  "title": "Question words – what, who, where",
+  "example": "What is this?",
+  "file": "A0-G15.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 16,
+  "title": "There is – introduction",
+  "example": "There is a cat.",
+  "file": "A0-G16.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 17,
+  "title": "Like/don't like – basic preferences",
+  "example": "I like apples.",
+  "file": "A0-G17.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Grammar",
+  "n": 18,
+  "title": "Basic conjunction – and",
+  "example": "A cat and a dog.",
+  "file": "A0-G18.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 1,
+  "title": "Greetings",
+  "example": "Hello, goodbye, good morning",
+  "file": "A0-V01.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 2,
+  "title": "Numbers 0–20",
+  "example": "Counting",
+  "file": "A0-V02.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 3,
+  "title": "Colours",
+  "example": "Basic colours",
+  "file": "A0-V03.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 4,
+  "title": "Family",
+  "example": "Mum, dad, sister, brother",
+  "file": "A0-V04.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 5,
+  "title": "Body parts",
+  "example": "Head, arms, legs",
+  "file": "A0-V05.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 6,
+  "title": "Animals",
+  "example": "Pets and farm animals",
+  "file": "A0-V06.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 7,
+  "title": "School objects",
+  "example": "Pen, pencil, book, bag",
+  "file": "A0-V07.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 8,
+  "title": "Classroom instructions",
+  "example": "Listen, look, repeat",
+  "file": "A0-V08.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 9,
+  "title": "Toys",
+  "example": "Ball, doll, teddy bear",
+  "file": "A0-V09.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 10,
+  "title": "Food",
+  "example": "Basic food and drinks",
+  "file": "A0-V10.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 11,
+  "title": "Fruit and vegetables",
+  "example": "Apple, banana, carrot",
+  "file": "A0-V11.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 12,
+  "title": "Clothes",
+  "example": "T-shirt, shoes, trousers",
+  "file": "A0-V12.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 13,
+  "title": "Weather",
+  "example": "Sunny, rainy, cold",
+  "file": "A0-V13.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 14,
+  "title": "Feelings",
+  "example": "Happy, sad, tired",
+  "file": "A0-V14.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 15,
+  "title": "Basic actions",
+  "example": "Run, jump, swim",
+  "file": "A0-V15.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 16,
+  "title": "Shapes",
+  "example": "Circle, square, triangle",
+  "file": "A0-V16.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 17,
+  "title": "House and rooms",
+  "example": "Kitchen, bedroom",
+  "file": "A0-V17.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 18,
+  "title": "Days of the week",
+  "example": "Monday–Sunday",
+  "file": "A0-V18.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 19,
+  "title": "Size and appearance",
+  "example": "Big, small, long, short",
+  "file": "A0-V19.json",
+  "reuse": false
+ },
+ {
+  "level": "A0",
+  "kind": "Vocabulary",
+  "n": 20,
+  "title": "Basic everyday objects",
+  "example": "Door, window, chair",
+  "file": "A0-V20.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 1,
+  "title": "Verb to be – all forms",
+  "example": "Is she a teacher?",
+  "file": "A1-G01.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 2,
+  "title": "Subject and object pronouns",
+  "example": "I know him.",
+  "file": "A1-G02.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 3,
+  "title": "Possessive adjectives",
+  "example": "Her name is Lucy.",
+  "file": "A1-G03.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 4,
+  "title": "Possessive 's",
+  "example": "Tom's bike",
+  "file": "A1-G04.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 5,
+  "title": "Articles – a/an/the",
+  "example": "The book is on the desk.",
+  "file": "A1-G05.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 6,
+  "title": "Singular/plural nouns",
+  "example": "children, boxes",
+  "file": "A1-G06.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 7,
+  "title": "This/that/these/those",
+  "example": "These are my shoes.",
+  "file": "A1-G07.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 8,
+  "title": "Have got – all forms",
+  "example": "Have you got a bike?",
+  "file": "A1-G08.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 9,
+  "title": "Present Simple – affirmative",
+  "example": "She plays tennis.",
+  "file": "A1-G09.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 10,
+  "title": "Present Simple – negative",
+  "example": "He doesn't like fish.",
+  "file": "A1-G10.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 11,
+  "title": "Present Simple – questions",
+  "example": "Do you play football?",
+  "file": "A1-G11.json",
+  "reuse": true
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 12,
+  "title": "Adverbs of frequency",
+  "example": "Always, usually, never",
+  "file": "A1-G12.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 13,
+  "title": "Present Continuous – affirmative",
+  "example": "I am reading.",
+  "file": "A1-G13.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 14,
+  "title": "Present Continuous – negative/questions",
+  "example": "Are you sleeping?",
+  "file": "A1-G14.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 15,
+  "title": "Present Simple vs Continuous – basic",
+  "example": "I play / I'm playing.",
+  "file": "A1-G15.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 16,
+  "title": "Can/can't – ability and permission",
+  "example": "Can I go out?",
+  "file": "A1-G16.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 17,
+  "title": "Imperatives",
+  "example": "Don't run!",
+  "file": "A1-G17.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 18,
+  "title": "There is/there are",
+  "example": "There are three chairs.",
+  "file": "A1-G18.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 19,
+  "title": "Some/any – introduction",
+  "example": "Have you got any milk?",
+  "file": "A1-G19.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 20,
+  "title": "Countable/uncountable nouns",
+  "example": "Apples, water",
+  "file": "A1-G20.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 21,
+  "title": "How much/how many",
+  "example": "How many books?",
+  "file": "A1-G21.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 22,
+  "title": "Prepositions of place",
+  "example": "Behind, next to, between",
+  "file": "A1-G22.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 23,
+  "title": "Prepositions of time",
+  "example": "At 7, on Monday, in May",
+  "file": "A1-G23.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 24,
+  "title": "Question words",
+  "example": "Who, what, when, why, how",
+  "file": "A1-G24.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 25,
+  "title": "Like/love/hate + -ing",
+  "example": "I love swimming.",
+  "file": "A1-G25.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 26,
+  "title": "Would like + noun/to-infinitive",
+  "example": "I'd like some water.",
+  "file": "A1-G26.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 27,
+  "title": "Basic conjunctions",
+  "example": "And, but, because",
+  "file": "A1-G27.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 28,
+  "title": "Adjectives and word order",
+  "example": "A beautiful red dress",
+  "file": "A1-G28.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 29,
+  "title": "Comparative adjectives",
+  "example": "Bigger, smaller",
+  "file": "A1-G29.json",
+  "reuse": true
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 30,
+  "title": "Superlative adjectives",
+  "example": "The biggest",
+  "file": "A1-G30.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 31,
+  "title": "Was/were – basic past",
+  "example": "I was at home.",
+  "file": "A1-G31.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 32,
+  "title": "Past Simple – regular verbs",
+  "example": "I watched TV.",
+  "file": "A1-G32.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 33,
+  "title": "Past Simple – common irregular verbs",
+  "example": "I went to school.",
+  "file": "A1-G33.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 34,
+  "title": "Going to – basic future plans",
+  "example": "I'm going to play.",
+  "file": "A1-G34.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Grammar",
+  "n": 35,
+  "title": "Must/mustn't – basic rules",
+  "example": "You mustn't run.",
+  "file": "A1-G35.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 1,
+  "title": "Personal information",
+  "example": "Name, age, nationality",
+  "file": "A1-V01.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 2,
+  "title": "Countries and nationalities",
+  "example": "Czech, British, Spanish",
+  "file": "A1-V02.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 3,
+  "title": "Family and relationships",
+  "example": "Cousin, grandparents",
+  "file": "A1-V03.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 4,
+  "title": "Physical appearance",
+  "example": "Tall, short, curly hair",
+  "file": "A1-V04.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 5,
+  "title": "Personality",
+  "example": "Friendly, funny, shy",
+  "file": "A1-V05.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 6,
+  "title": "Daily routines",
+  "example": "Wake up, brush teeth",
+  "file": "A1-V06.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 7,
+  "title": "Time and dates",
+  "example": "Clock, months, seasons",
+  "file": "A1-V07.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 8,
+  "title": "School subjects",
+  "example": "Maths, English, science",
+  "file": "A1-V08.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 9,
+  "title": "Classroom language",
+  "example": "Instructions, requests",
+  "file": "A1-V09.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 10,
+  "title": "Hobbies and interests",
+  "example": "Reading, drawing, gaming",
+  "file": "A1-V10.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 11,
+  "title": "Sports",
+  "example": "Football, swimming, cycling",
+  "file": "A1-V11.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 12,
+  "title": "Food and meals",
+  "example": "Breakfast, lunch, dinner",
+  "file": "A1-V12.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 13,
+  "title": "Shopping",
+  "example": "Price, money, buy",
+  "file": "A1-V13.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 14,
+  "title": "Clothes and accessories",
+  "example": "Jacket, scarf, gloves",
+  "file": "A1-V14.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 15,
+  "title": "House and furniture",
+  "example": "Sofa, wardrobe, carpet",
+  "file": "A1-V15.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 16,
+  "title": "Town and places",
+  "example": "Hospital, library, cinema",
+  "file": "A1-V16.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 17,
+  "title": "Directions",
+  "example": "Turn left, go straight",
+  "file": "A1-V17.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 18,
+  "title": "Transport",
+  "example": "Bus, train, bicycle",
+  "file": "A1-V18.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 19,
+  "title": "Jobs",
+  "example": "Doctor, teacher, firefighter",
+  "file": "A1-V19.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 20,
+  "title": "Weather and seasons",
+  "example": "Cloudy, windy, snowy",
+  "file": "A1-V20.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 21,
+  "title": "Nature",
+  "example": "Forest, mountain, river",
+  "file": "A1-V21.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 22,
+  "title": "Animals and habitats",
+  "example": "Wild animals, farm animals",
+  "file": "A1-V22.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 23,
+  "title": "Holidays and celebrations",
+  "example": "Birthday, Christmas",
+  "file": "A1-V23.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 24,
+  "title": "Free time",
+  "example": "Weekend activities",
+  "file": "A1-V24.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 25,
+  "title": "Health and body",
+  "example": "Headache, stomachache",
+  "file": "A1-V25.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 26,
+  "title": "Feelings and emotions",
+  "example": "Excited, worried, bored",
+  "file": "A1-V26.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 27,
+  "title": "Technology",
+  "example": "Phone, computer, internet",
+  "file": "A1-V27.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 28,
+  "title": "Travel and holidays",
+  "example": "Beach, hotel, suitcase",
+  "file": "A1-V28.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 29,
+  "title": "Household activities",
+  "example": "Clean, cook, wash",
+  "file": "A1-V29.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 30,
+  "title": "Common verbs",
+  "example": "Make, take, give, get",
+  "file": "A1-V30.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 31,
+  "title": "Describing objects",
+  "example": "Material, colour, size",
+  "file": "A1-V31.json",
+  "reuse": false
+ },
+ {
+  "level": "A1",
+  "kind": "Vocabulary",
+  "n": 32,
+  "title": "Basic opposites",
+  "example": "Easy/difficult, hot/cold",
+  "file": "A1-V32.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 1,
+  "title": "Present Simple – consolidation",
+  "example": "She works every day.",
+  "file": "A2-G01.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 2,
+  "title": "Present Continuous – consolidation",
+  "example": "I'm studying now.",
+  "file": "A2-G02.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 3,
+  "title": "Present Simple vs Continuous",
+  "example": "Usually vs now",
+  "file": "A2-G03.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 4,
+  "title": "Stative verbs – basic",
+  "example": "Know, like, want",
+  "file": "A2-G04.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 5,
+  "title": "Past Simple – regular verbs",
+  "example": "We visited London.",
+  "file": "A2-G05.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 6,
+  "title": "Past Simple – irregular verbs",
+  "example": "She bought a bike.",
+  "file": "A2-G06.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 7,
+  "title": "Past Simple – questions/negatives",
+  "example": "Did you see him?",
+  "file": "A2-G07.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 8,
+  "title": "Past Continuous",
+  "example": "I was watching TV.",
+  "file": "A2-G08.json",
+  "reuse": true
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 9,
+  "title": "Past Simple vs Past Continuous",
+  "example": "I was reading when...",
+  "file": "A2-G09.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 10,
+  "title": "Used to – introduction",
+  "example": "I used to play tennis.",
+  "file": "A2-G10.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 11,
+  "title": "Future – going to",
+  "example": "I'm going to travel.",
+  "file": "A2-G11.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 12,
+  "title": "Future – will/won't",
+  "example": "I'll help you.",
+  "file": "A2-G12.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 13,
+  "title": "Present Continuous – future arrangements",
+  "example": "I'm meeting Tom tomorrow.",
+  "file": "A2-G13.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 14,
+  "title": "Future forms – basic comparison",
+  "example": "Will vs going to",
+  "file": "A2-G14.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 15,
+  "title": "Present Perfect – introduction",
+  "example": "I have visited Paris.",
+  "file": "A2-G15.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 16,
+  "title": "Present Perfect – ever/never",
+  "example": "Have you ever...?",
+  "file": "A2-G16.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 17,
+  "title": "Present Perfect vs Past Simple – basic",
+  "example": "I've seen it / I saw it yesterday.",
+  "file": "A2-G17.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 18,
+  "title": "Comparative adjectives",
+  "example": "More interesting",
+  "file": "A2-G18.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 19,
+  "title": "Superlative adjectives",
+  "example": "The most expensive",
+  "file": "A2-G19.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 20,
+  "title": "As...as / not as...as",
+  "example": "As tall as",
+  "file": "A2-G20.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 21,
+  "title": "Too/enough",
+  "example": "Too expensive, old enough",
+  "file": "A2-G21.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 22,
+  "title": "Much/many/a lot of",
+  "example": "A lot of people",
+  "file": "A2-G22.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 23,
+  "title": "Some/any/no",
+  "example": "No money, some food",
+  "file": "A2-G23.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 24,
+  "title": "A few/a little",
+  "example": "A little water",
+  "file": "A2-G24.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 25,
+  "title": "Indefinite pronouns",
+  "example": "Someone, anything, nowhere",
+  "file": "A2-G25.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 26,
+  "title": "Must/mustn't",
+  "example": "Obligation/prohibition",
+  "file": "A2-G26.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 27,
+  "title": "Have to/don't have to",
+  "example": "External obligation",
+  "file": "A2-G27.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 28,
+  "title": "Should/shouldn't",
+  "example": "Advice",
+  "file": "A2-G28.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 29,
+  "title": "Could/couldn't",
+  "example": "Past ability",
+  "file": "A2-G29.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 30,
+  "title": "May/might – basic possibility",
+  "example": "It might rain.",
+  "file": "A2-G30.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 31,
+  "title": "Would like / would rather – basic",
+  "example": "I'd rather stay home.",
+  "file": "A2-G31.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 32,
+  "title": "Gerunds and infinitives",
+  "example": "Enjoy doing, want to do",
+  "file": "A2-G32.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 33,
+  "title": "Zero conditional",
+  "example": "If you heat ice, it melts.",
+  "file": "A2-G33.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 34,
+  "title": "First conditional",
+  "example": "If it rains, I'll stay home.",
+  "file": "A2-G34.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 35,
+  "title": "Relative clauses – who/which/that",
+  "example": "The girl who lives here",
+  "file": "A2-G35.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 36,
+  "title": "Passive voice – basic present",
+  "example": "English is spoken here.",
+  "file": "A2-G36.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 37,
+  "title": "Passive voice – basic past",
+  "example": "It was made in China.",
+  "file": "A2-G37.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 38,
+  "title": "Adverbs of manner",
+  "example": "Slowly, carefully",
+  "file": "A2-G38.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 39,
+  "title": "Adjective vs adverb",
+  "example": "Good vs well",
+  "file": "A2-G39.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 40,
+  "title": "Reflexive pronouns",
+  "example": "Myself, yourself",
+  "file": "A2-G40.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 41,
+  "title": "Possessive pronouns",
+  "example": "Mine, yours, theirs",
+  "file": "A2-G41.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 42,
+  "title": "Question tags – introduction",
+  "example": "You're Czech, aren't you?",
+  "file": "A2-G42.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 43,
+  "title": "Indirect questions – basic",
+  "example": "Can you tell me where...?",
+  "file": "A2-G43.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 44,
+  "title": "Reported speech – simple statements (extension)",
+  "example": "She said she was tired.",
+  "file": "A2-G44.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 45,
+  "title": "Phrasal verbs – common",
+  "example": "Get up, look after",
+  "file": "A2-G45.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 46,
+  "title": "Conjunctions and linkers",
+  "example": "Although, however, so",
+  "file": "A2-G46.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 47,
+  "title": "Sequencing expressions",
+  "example": "First, then, finally",
+  "file": "A2-G47.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 48,
+  "title": "Prepositions – extended",
+  "example": "Across, through, towards",
+  "file": "A2-G48.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 49,
+  "title": "Verb + preposition",
+  "example": "Listen to, wait for",
+  "file": "A2-G49.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Grammar",
+  "n": 50,
+  "title": "Word formation – basic",
+  "example": "Happy/unhappy, care/careful",
+  "file": "A2-G50.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 1,
+  "title": "Personal identity",
+  "example": "Background, experiences",
+  "file": "A2-V01.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 2,
+  "title": "Relationships",
+  "example": "Friendship, arguments",
+  "file": "A2-V02.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 3,
+  "title": "Personality and character",
+  "example": "Honest, confident, selfish",
+  "file": "A2-V03.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 4,
+  "title": "Education",
+  "example": "Exams, grades, learning",
+  "file": "A2-V04.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 5,
+  "title": "School life",
+  "example": "Rules, projects, activities",
+  "file": "A2-V05.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 6,
+  "title": "Careers and jobs",
+  "example": "Professions, workplace",
+  "file": "A2-V06.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 7,
+  "title": "Work activities",
+  "example": "Earn, apply, interview",
+  "file": "A2-V07.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 8,
+  "title": "Daily life and responsibilities",
+  "example": "Chores, obligations",
+  "file": "A2-V08.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 9,
+  "title": "Housing and accommodation",
+  "example": "Rent, apartment, facilities",
+  "file": "A2-V09.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 10,
+  "title": "Food and cooking",
+  "example": "Ingredients, recipes",
+  "file": "A2-V10.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 11,
+  "title": "Restaurants and ordering",
+  "example": "Menu, bill, reservation",
+  "file": "A2-V11.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 12,
+  "title": "Shopping and consumer habits",
+  "example": "Discounts, returns",
+  "file": "A2-V12.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 13,
+  "title": "Fashion and appearance",
+  "example": "Styles, trends, accessories",
+  "file": "A2-V13.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 14,
+  "title": "Health and illnesses",
+  "example": "Symptoms, treatment",
+  "file": "A2-V14.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 15,
+  "title": "Healthy lifestyle",
+  "example": "Exercise, diet, sleep",
+  "file": "A2-V15.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 16,
+  "title": "Sports and competitions",
+  "example": "Training, tournaments",
+  "file": "A2-V16.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 17,
+  "title": "Travel and tourism",
+  "example": "Sightseeing, booking",
+  "file": "A2-V17.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 18,
+  "title": "Transport and journeys",
+  "example": "Delays, tickets, traffic",
+  "file": "A2-V18.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 19,
+  "title": "Cities and urban life",
+  "example": "Facilities, neighbourhoods",
+  "file": "A2-V19.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 20,
+  "title": "Nature and landscapes",
+  "example": "Coast, valley, waterfall",
+  "file": "A2-V20.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 21,
+  "title": "Environment",
+  "example": "Pollution, recycling",
+  "file": "A2-V21.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 22,
+  "title": "Climate and weather",
+  "example": "Forecasts, extreme weather",
+  "file": "A2-V22.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 23,
+  "title": "Animals and wildlife",
+  "example": "Habitats, endangered species",
+  "file": "A2-V23.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 24,
+  "title": "Technology and devices",
+  "example": "Apps, software, gadgets",
+  "file": "A2-V24.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 25,
+  "title": "Internet and social media",
+  "example": "Posts, followers, privacy",
+  "file": "A2-V25.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 26,
+  "title": "Digital communication",
+  "example": "Messages, emails, calls",
+  "file": "A2-V26.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 27,
+  "title": "Entertainment",
+  "example": "Films, series, music",
+  "file": "A2-V27.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 28,
+  "title": "Books and stories",
+  "example": "Characters, plot, genres",
+  "file": "A2-V28.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 29,
+  "title": "Arts and culture",
+  "example": "Museums, exhibitions",
+  "file": "A2-V29.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 30,
+  "title": "Festivals and traditions",
+  "example": "Celebrations, customs",
+  "file": "A2-V30.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 31,
+  "title": "Feelings and emotions",
+  "example": "Disappointed, proud, nervous",
+  "file": "A2-V31.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 32,
+  "title": "Opinions and preferences",
+  "example": "Agree, disagree, prefer",
+  "file": "A2-V32.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 33,
+  "title": "Problems and solutions",
+  "example": "Advice, decisions",
+  "file": "A2-V33.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 34,
+  "title": "Plans and ambitions",
+  "example": "Goals, future intentions",
+  "file": "A2-V34.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 35,
+  "title": "Life events",
+  "example": "Moving, graduating",
+  "file": "A2-V35.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 36,
+  "title": "Money and personal finance",
+  "example": "Saving, spending",
+  "file": "A2-V36.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 37,
+  "title": "Communication and conversation",
+  "example": "Explaining, suggesting",
+  "file": "A2-V37.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 38,
+  "title": "Common phrasal verbs",
+  "example": "Turn on, give up, find out",
+  "file": "A2-V38.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 39,
+  "title": "Collocations",
+  "example": "Make a decision, take a break",
+  "file": "A2-V39.json",
+  "reuse": false
+ },
+ {
+  "level": "A2",
+  "kind": "Vocabulary",
+  "n": 40,
+  "title": "Common word families",
+  "example": "Decide, decision, decisive",
+  "file": "A2-V40.json",
+  "reuse": false
+ }
+]
